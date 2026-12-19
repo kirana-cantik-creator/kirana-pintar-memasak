@@ -1,58 +1,108 @@
 PANDUAN FOTO RESEP (Kirana Pintar Memasak)
 
-Buat folder bernama foto di repository GitHub, lalu unggah foto dengan nama sesuai nomor resep, format JPG.
-Contoh: resep nomor 1 menjadi foto/1.jpg
+Unggah foto ke halaman utama repository GitHub dengan nama file sesuai nomor resep, format JPG, tanpa garis miring.
+Contoh: resep nomor 1 diberi nama foto-1.jpg
 Ukuran saran: lebar sekitar 800 piksel, di bawah 300 KB.
-Aplikasi otomatis memakai foto ini; jika belum ada, tampil emoji.
+Jika foto belum ada, aplikasi menampilkan emoji.
 
 Nomor dan nama resep:
-1  Nasi Goreng Kampung  ->  foto/1.jpg
-2  Rendang Sapi  ->  foto/2.jpg
-3  Soto Ayam Lamongan  ->  foto/3.jpg
-4  Sambal Terasi  ->  foto/4.jpg
-5  Tempe Mendoan  ->  foto/5.jpg
-6  Ayam Goreng Kuning  ->  foto/6.jpg
-7  Sayur Asem  ->  foto/7.jpg
-8  Tumis Kangkung  ->  foto/8.jpg
-9  Bubur Kacang Hijau  ->  foto/9.jpg
-10  Kolak Pisang  ->  foto/10.jpg
-11  Perkedel Kentang  ->  foto/11.jpg
-12  Wedang Jahe  ->  foto/12.jpg
-13  Gado-gado  ->  foto/13.jpg
-14  Opor Ayam  ->  foto/14.jpg
-15  Telur Balado  ->  foto/15.jpg
-16  Nasi Uduk  ->  foto/16.jpg
-17  Pisang Goreng  ->  foto/17.jpg
-18  Es Cendol  ->  foto/18.jpg
-19  Bolu Kukus Mekar  ->  foto/19.jpg
-20  Klepon  ->  foto/20.jpg
-21  Dadar Gulung  ->  foto/21.jpg
-22  Nagasari  ->  foto/22.jpg
-23  Cireng  ->  foto/23.jpg
-24  Keripik Tempe  ->  foto/24.jpg
-25  Es Jeruk Peras  ->  foto/25.jpg
-26  Es Kelapa Muda  ->  foto/26.jpg
-27  Jamu Kunyit Asam  ->  foto/27.jpg
-28  Sate Ayam Bumbu Kacang  ->  foto/28.jpg
-29  Ikan Bakar Bumbu Kuning  ->  foto/29.jpg
-30  Pepes Ikan  ->  foto/30.jpg
-31  Bakwan Sayur  ->  foto/31.jpg
-32  Perkedel Jagung  ->  foto/32.jpg
-33  Sup Ayam Sayuran  ->  foto/33.jpg
-34  Capcay  ->  foto/34.jpg
-35  Orek Tempe  ->  foto/35.jpg
-36  Sambal Matah  ->  foto/36.jpg
-37  Ayam Bakar Kecap  ->  foto/37.jpg
-38  Sayur Lodeh  ->  foto/38.jpg
-39  Mie Goreng Jawa  ->  foto/39.jpg
-40  Bubur Ayam  ->  foto/40.jpg
-41  Kue Cubit  ->  foto/41.jpg
-42  Getuk Singkong  ->  foto/42.jpg
-43  Es Alpukat  ->  foto/43.jpg
-44  Es Cincau Gula Merah  ->  foto/44.jpg
-45  Nasi Kuning  ->  foto/45.jpg
-46  Pecel Sayur  ->  foto/46.jpg
-47  Rawon  ->  foto/47.jpg
-48  Gudeg Nangka  ->  foto/48.jpg
-49  Pempek Lenjer  ->  foto/49.jpg
-50  Singkong Goreng  ->  foto/50.jpg
+1  Nasi Goreng Kampung  ->  foto-1.jpg
+2  Rendang Sapi  ->  foto-2.jpg
+3  Soto Ayam Lamongan  ->  foto-3.jpg
+4  Sambal Terasi  ->  foto-4.jpg
+5  Tempe Mendoan  ->  foto-5.jpg
+6  Ayam Goreng Kuning  ->  foto-6.jpg
+7  Sayur Asem  ->  foto-7.jpg
+8  Tumis Kangkung  ->  foto-8.jpg
+9  Bubur Kacang Hijau  ->  foto-9.jpg
+10  Kolak Pisang  ->  foto-10.jpg
+11  Perkedel Kentang  ->  foto-11.jpg
+12  Wedang Jahe  ->  foto-12.jpg
+13  Gado-gado  ->  foto-13.jpg
+14  Opor Ayam  ->  foto-14.jpg
+15  Telur Balado  ->  foto-15.jpg
+16  Nasi Uduk  ->  foto-16.jpg
+17  Pisang Goreng  ->  foto-17.jpg
+18  Es Cendol  ->  foto-18.jpg
+19  Bolu Kukus Mekar  ->  foto-19.jpg
+20  Klepon  ->  foto-20.jpg
+21  Dadar Gulung  ->  foto-21.jpg
+22  Nagasari  ->  foto-22.jpg
+23  Cireng  ->  foto-23.jpg
+24  Keripik Tempe  ->  foto-24.jpg
+25  Es Jeruk Peras  ->  foto-25.jpg
+26  Es Kelapa Muda  ->  foto-26.jpg
+27  Jamu Kunyit Asam  ->  foto-27.jpg
+28  Sate Ayam Bumbu Kacang  ->  foto-28.jpg
+29  Ikan Bakar Bumbu Kuning  ->  foto-29.jpg
+30  Pepes Ikan  ->  foto-30.jpg
+31  Bakwan Sayur  ->  foto-31.jpg
+32  Perkedel Jagung  ->  foto-32.jpg
+33  Sup Ayam Sayuran  ->  foto-33.jpg
+34  Capcay  ->  foto-34.jpg
+35  Orek Tempe  ->  foto-35.jpg
+36  Sambal Matah  ->  foto-36.jpg
+37  Ayam Bakar Kecap  ->  foto-37.jpg
+38  Sayur Lodeh  ->  foto-38.jpg
+39  Mie Goreng Jawa  ->  foto-39.jpg
+40  Bubur Ayam  ->  foto-40.jpg
+41  Kue Cubit  ->  foto-41.jpg
+42  Getuk Singkong  ->  foto-42.jpg
+43  Es Alpukat  ->  foto-43.jpg
+44  Es Cincau Gula Merah  ->  foto-44.jpg
+45  Nasi Kuning  ->  foto-45.jpg
+46  Pecel Sayur  ->  foto-46.jpg
+47  Rawon  ->  foto-47.jpg
+48  Gudeg Nangka  ->  foto-48.jpg
+49  Pempek Lenjer  ->  foto-49.jpg
+50  Singkong Goreng  ->  foto-50.jpg
+51  Mie Aceh  ->  foto-51.jpg
+52  Gulai Ikan  ->  foto-52.jpg
+53  Soto Betawi  ->  foto-53.jpg
+54  Ketoprak  ->  foto-54.jpg
+55  Bakso Sapi  ->  foto-55.jpg
+56  Tahu Tek  ->  foto-56.jpg
+57  Pecel Lele  ->  foto-57.jpg
+58  Ayam Taliwang  ->  foto-58.jpg
+59  Ikan Kuah Kuning  ->  foto-59.jpg
+60  Papeda  ->  foto-60.jpg
+61  Coto Makassar  ->  foto-61.jpg
+62  Ikan Woku  ->  foto-62.jpg
+63  Soto Banjar  ->  foto-63.jpg
+64  Nasi Liwet  ->  foto-64.jpg
+65  Karedok  ->  foto-65.jpg
+66  Es Teler  ->  foto-66.jpg
+67  Bandrek  ->  foto-67.jpg
+68  Risoles  ->  foto-68.jpg
+69  Lumpia Goreng Sayur  ->  foto-69.jpg
+70  Tahu Isi  ->  foto-70.jpg
+71  Tumis Buncis Wortel  ->  foto-71.jpg
+72  Sayur Sop  ->  foto-72.jpg
+73  Sambal Bawang  ->  foto-73.jpg
+74  Sambal Tomat  ->  foto-74.jpg
+75  Rujak Buah  ->  foto-75.jpg
+76  Ayam Betutu  ->  foto-76.jpg
+77  Sate Lilit  ->  foto-77.jpg
+78  Plecing Kangkung  ->  foto-78.jpg
+79  Jagung Bose  ->  foto-79.jpg
+80  Soto Medan  ->  foto-80.jpg
+81  Pindang Patin  ->  foto-81.jpg
+82  Tekwan  ->  foto-82.jpg
+83  Semur Daging  ->  foto-83.jpg
+84  Ayam Rica-Rica  ->  foto-84.jpg
+85  Tempe Bacem  ->  foto-85.jpg
+86  Sayur Bayam Bening  ->  foto-86.jpg
+87  Mie Rebus  ->  foto-87.jpg
+88  Kue Lumpur  ->  foto-88.jpg
+89  Serabi  ->  foto-89.jpg
+90  Pukis  ->  foto-90.jpg
+91  Es Teh Manis  ->  foto-91.jpg
+92  Susu Jahe  ->  foto-92.jpg
+93  Kopi Susu Gula Aren  ->  foto-93.jpg
+94  Bubur Sumsum  ->  foto-94.jpg
+95  Rempeyek Kacang  ->  foto-95.jpg
+96  Acar Timun  ->  foto-96.jpg
+97  Sup Jagung Telur  ->  foto-97.jpg
+98  Gulai Telur  ->  foto-98.jpg
+99  Pepes Tahu  ->  foto-99.jpg
+100  Roti Bakar Cokelat Keju  ->  foto-100.jpg
