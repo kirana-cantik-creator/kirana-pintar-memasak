@@ -1,0 +1,47 @@
+HAK CIPTA DILINDUNGI / ALL RIGHTS RESERVED
+
+Kirana Pintar Memasak
+Hak Cipta (c) 2026 KIRANA CANTIK. Seluruh hak dilindungi.
+Kontak izin dan pertanyaan: WhatsApp 085604987866
+
+1. KEPEMILIKAN
+Aplikasi ini, termasuk kode, teks resep, materi belajar, kuis, desain tampilan,
+logo, maskot "Kirana", dan foto, adalah milik KIRANA CANTIK, kecuali bagian
+pihak ketiga yang disebut pada nomor 5.
+
+2. YANG DIPERBOLEHKAN
+a. Memakai aplikasi untuk keperluan pribadi dan keluarga.
+b. Membagikan tautan resmi aplikasi kepada orang lain.
+c. Menyalin atau membagikan satu resep dengan mencantumkan sumber
+   "Kirana Pintar Memasak".
+
+3. YANG TIDAK DIPERBOLEHKAN TANPA IZIN TERTULIS
+a. Menyalin, memodifikasi, atau mengunggah ulang kode aplikasi, paket APK,
+   atau seluruh aplikasi.
+b. Menjual, menyewakan, atau mengomersialkan aplikasi atau bagiannya.
+c. Menghapus atau mengubah tanda hak cipta dan nama pembuat.
+d. Memakai nama, logo, atau maskot "Kirana" untuk produk lain.
+e. Menyalin database resep, kuis, atau foto dalam jumlah besar.
+
+4. IZIN
+Untuk meminta izin, hubungi kontak di atas dan jelaskan tujuan penggunaan.
+
+5. PIHAK KETIGA
+Aplikasi versi Android dibangun dengan Capacitor (lisensi MIT, hak cipta
+pengembang Capacitor). Tautan ke Google Maps, YouTube, Cookpad, dan layanan
+lain adalah milik pemiliknya masing-masing. Resep tradisional adalah
+pengetahuan bersama; hak cipta di sini berlaku pada cara penulisan, susunan,
+dan materi asli dalam aplikasi ini.
+
+6. TANPA JAMINAN
+Aplikasi disediakan "apa adanya". Informasi herbal, pantangan saat sakit,
+dan kalori bersifat umum dan bukan nasihat medis. Pembuat tidak bertanggung
+jawab atas kerugian yang timbul dari penggunaan aplikasi.
+
+7. PELANGGARAN
+Pelanggaran dapat dilaporkan kepada penyedia platform (misalnya GitHub atau
+Google) dan ditempuh melalui jalur hukum yang berlaku di Indonesia.
+
+Copyright (c) 2026 KIRANA CANTIK. All rights reserved. No part of this
+software may be copied, modified, distributed, or sold without prior written
+permission from the copyright holder.
