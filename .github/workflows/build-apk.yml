@@ -11,6 +11,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      HAS_KEY: ${{ secrets.KEYSTORE_BASE64 != '' }}
     steps:
       - name: Ambil kode
         uses: actions/checkout@v4
@@ -36,6 +38,19 @@ jobs:
           cp foto-*.jpg www/ 2>/dev/null || true
           ls www
 
+      - name: Tentukan nomor versi dari Release
+        run: |
+          if [ "${{ github.event_name }}" = "release" ]; then
+            VER="${{ github.event.release.tag_name }}"
+            VER="${VER#v}"
+          else
+            VER="1.0.${{ github.run_number }}"
+          fi
+          echo "APP_VER=$VER" >> "$GITHUB_ENV"
+          sed -i "s/__APP_VER__/$VER/" www/index.html
+          grep -c "$VER" www/index.html
+          echo "Versi aplikasi: $VER"
+
       - name: Buat proyek Android (Capacitor)
         run: |
           npm init -y
@@ -56,19 +71,32 @@ jobs:
             done
           fi
 
-      - name: Atur nomor versi
+      - name: Atur nomor versi Android
         run: |
           sed -i "s/versionCode 1/versionCode ${{ github.run_number }}/" android/app/build.gradle
-          sed -i "s/versionName \"1.0\"/versionName \"1.0.${{ github.run_number }}\"/" android/app/build.gradle
+          sed -i "s/versionName \"1.0\"/versionName \"${APP_VER}\"/" android/app/build.gradle
+          grep -n "versionCode\|versionName" android/app/build.gradle
 
-      - name: Bangun APK
-        working-directory: android
+      - name: Bangun APK bertanda tangan
+        if: env.HAS_KEY == 'true'
+        env:
+          KS_B64: ${{ secrets.KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          KS_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: |
-          chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          echo "$KS_B64" | base64 -d > kirana.jks
+          (cd android && chmod +x gradlew && ./gradlew assembleRelease --no-daemon)
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$BT/zipalign" -p -f 4 android/app/build/outputs/apk/release/app-release-unsigned.apk aligned.apk
+          "$BT/apksigner" sign --ks kirana.jks --ks-key-alias "$KS_ALIAS" --ks-pass env:KS_PASS --key-pass env:KS_PASS --out Kirana-Pintar-Memasak.apk aligned.apk
+          "$BT/apksigner" verify Kirana-Pintar-Memasak.apk
+          rm -f kirana.jks
 
-      - name: Ganti nama APK
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk Kirana-Pintar-Memasak.apk
+      - name: Bangun APK debug (jika kunci belum dipasang)
+        if: env.HAS_KEY != 'true'
+        run: |
+          (cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon)
+          cp android/app/build/outputs/apk/debug/app-debug.apk Kirana-Pintar-Memasak.apk
 
       - name: Simpan APK sebagai artifact
         uses: actions/upload-artifact@v4
